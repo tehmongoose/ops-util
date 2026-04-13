@@ -1,0 +1,13 @@
+{
+  "name": "ciam-mock-server",
+  "version": "1.0.0",
+  "description": "Local mock for CIAM Identity Management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}

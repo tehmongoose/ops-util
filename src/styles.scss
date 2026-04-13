@@ -1,0 +1,212 @@
+@use 'styles/variables' as v;
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: v.$font-family;
+  background: v.$efx-bg;
+  color: v.$efx-text-primary;
+}
+
+/* ─── Material primary color overrides ─────────────────────────────────────── */
+.mat-mdc-raised-button.mat-primary,
+.mat-mdc-flat-button.mat-primary,
+.mat-mdc-fab.mat-primary,
+.mat-mdc-mini-fab.mat-primary {
+  --mdc-filled-button-container-color: #{v.$efx-red};
+  --mdc-filled-button-label-text-color: #fff;
+}
+
+.mat-mdc-button.mat-primary {
+  --mdc-text-button-label-text-color: #{v.$efx-red};
+}
+
+.mat-mdc-outlined-button.mat-primary {
+  --mdc-outlined-button-label-text-color: #{v.$efx-red};
+  --mdc-outlined-button-outline-color: #{v.$efx-red};
+}
+
+.mat-mdc-progress-bar {
+  --mdc-linear-progress-active-indicator-color: #{v.$efx-red};
+}
+
+/* ─── Layout ────────────────────────────────────────────────────────────────── */
+.section-container {
+  max-width: 1100px;
+}
+
+.section-container h2 {
+  margin: 0 0 20px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: v.$efx-text-primary;
+  border-bottom: 1px solid v.$efx-border;
+  padding-bottom: 12px;
+}
+
+/* Reusable card spacing */
+mat-card {
+  margin-bottom: 20px;
+}
+
+mat-card-content {
+  padding-top: 8px !important;
+}
+
+/* ─── Error banner ──────────────────────────────────────────────────────────── */
+.warning-banner {
+  background: #fff8e1;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  color: #5f3d00;
+  padding: 10px 14px;
+  margin: 12px 0;
+  font-size: 0.875rem;
+}
+
+.warning-banner .warning-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.error-banner {
+  background: #fdecea;
+  border: 1px solid #f44336;
+  border-radius: 4px;
+  color: #b71c1c;
+  padding: 10px 14px;
+  margin: 12px 0;
+  font-size: 0.875rem;
+}
+
+.error-banner ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+/* ─── Tables ────────────────────────────────────────────────────────────────── */
+.mat-mdc-table {
+  width: 100%;
+}
+
+.results-table,
+.preview-table,
+.failures-table {
+  width: 100%;
+  margin-top: 12px;
+  border: 1px solid v.$efx-border;
+}
+
+tr.row-invalid td {
+  background: #fff8e1;
+}
+
+td.cell-error {
+  color: #b71c1c;
+  font-size: 0.8rem;
+}
+
+/* ─── Progress section ──────────────────────────────────────────────────────── */
+.progress-section {
+  margin: 12px 0;
+}
+
+.progress-label {
+  font-size: 0.875rem;
+  color: v.$efx-text-secondary;
+  margin-bottom: 6px;
+}
+
+mat-progress-bar {
+  margin-bottom: 8px;
+}
+
+/* ─── Search bar ────────────────────────────────────────────────────────────── */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search-bar mat-form-field {
+  flex: 1;
+  min-width: 240px;
+  max-width: 480px;
+}
+
+/* ─── Selected org summary ──────────────────────────────────────────────────── */
+.selected-org-summary {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.selected-org-summary p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+/* ─── Inline spinner ────────────────────────────────────────────────────────── */
+.inline-spinner {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+/* ─── Step heading ──────────────────────────────────────────────────────────── */
+.step-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: v.$efx-text-secondary;
+  margin-bottom: 4px;
+}
+
+/* ─── Result summary row ────────────────────────────────────────────────────── */
+.result-summary {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.result-summary .stat-label {
+  color: v.$efx-text-secondary;
+}
+
+.result-summary .stat-value {
+  font-weight: 600;
+}
+
+.result-summary .stat-failed {
+  color: #c62828;
+}
+
+.result-summary .stat-ok {
+  color: #2e7d32;
+}
+
+/* ─── File input ────────────────────────────────────────────────────────────── */
+.file-input-wrapper {
+  margin: 12px 0;
+}
+
+.file-input-wrapper label {
+  font-size: 0.875rem;
+  color: v.$efx-text-secondary;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ─── Nav active link (handled per-component) ──────────────────────────────── */

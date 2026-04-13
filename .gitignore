@@ -1,0 +1,26 @@
+# Angular build output
+dist/
+.angular/
+
+# Dependencies
+node_modules/
+mock-server/node_modules/
+
+# Environment files with real credentials — committed files use placeholder values
+# src/environments/environment.prod.ts  ← uncomment if prod env has real secrets
+
+# IDE / OS
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+*.zip
